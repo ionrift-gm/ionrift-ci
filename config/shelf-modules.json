@@ -11,12 +11,6 @@
       "repo": "ionrift-gm/ionrift-voice",
       "tier": "Acolyte",
       "uploadGcs": true
-    },
-    {
-      "id": "ionrift-bloodshed",
-      "repo": "ionrift-gm/ionrift-bloodshed",
-      "tier": "Acolyte",
-      "uploadGcs": true
     }
   ]
 }
